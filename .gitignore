@@ -1,0 +1,29 @@
+# ========================
+# Node / JavaScript / TypeScript
+# ========================
+node_modules/
+dist/
+build/
+coverage/
+.npm/
+.yarn/
+.yarnrc
+package-lock.json
+pnpm-lock.yaml
+*.log
+*.env
+.env.*
+*.tsbuildinfo
+
+# ========================
+# HTML / CSS
+# ========================
+*.sass-cache/
+*.scssc
+*.css.map
+*.css~
+*.tmp
+*.bak
+*.swp
+*.idea/
+*.vscode/

@@ -1,0 +1,36 @@
+
+
+[
+    {
+        "ID": 1,
+        "name": "Abdalaa Khaleel",
+        "Age": 25,
+        "Address": {
+        "street": "New Beni Suef CityFirst District, next to Al Nahda School",
+        "city": "Beni Suef ",
+        "country": "Egypt"
+        },
+        "Skills": ["C#", "SQL", "MVC", "WEP API"],
+        "IsLeader": true
+    },
+    {
+        "ID": 1,
+        "name": "Abdalaa Khaleel",
+        "Age": 25,
+        "Address": null,
+        "Skills": ["C#", "SQL", "MVC", "WEP API"],
+        "IsLeader": true
+    },
+    {
+        "ID": 1,
+        "name": "Abdalaa Khaleel",
+        "Age": 25,
+        "Address": {
+        "street": "New Beni Suef CityFirst District, next to Al Nahda School",
+        "city": "Beni Suef ",
+        "country": "Egypt"
+        },
+        "Skills": ["C#", "SQL", "MVC", "WEP API"],
+        "IsLeader": true
+    }
+]

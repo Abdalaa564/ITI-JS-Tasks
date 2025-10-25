@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 style="font-weight: bold; text-align: center; color: darkolivegreen; border: 20px; border-radius: 4px;">
+        Abdalaa Khaleel</h1>
+    <!-- **************************1*************** -->
+    <button id="dateAndTime"></button> <!-- the current date and time in local format -->
+    <!-- **************************1*************** -->
+    <div id="imgs" style="background-color: darkgray; text-align: center">
+        <img id="as" src="Posters/1.jpg" style="width: 300px; height: 400px; margin: 20px auto;" alt="">
+        <div style="text-align: center;">
+        <button onclick="previou()" style="padding: 10px 10px; margin: 5px;" id="img">Next</button>
+        <button  onclick="next()" style="padding: 10px 10px; margin: 5px;" id="img">Previous</button>
+        <button onclick="start()" style="padding: 10px 10px; margin: 5px;" id="img">Slide Show</button>
+        <button  onclick="stop()" style="padding: 10px 10px; margin: 5px;" id="img">Stop</button>
+        </div>
+        
+    </div>
+    <br><br><br>
+    <div>
+        <input type="text" id="display" readonly><br><br>
+        <button  onclick="calc('1')" style="padding: 10px 10px; margin: 5px;" id="img">1</button>
+        <button  onclick="calc('2')" style="padding: 10px 10px; margin: 5px;" id="img">2</button>
+        <button  onclick="calc('3')" style="padding: 10px 10px; margin: 5px;" id="img">3</button>
+        <button  onclick="calc('+')" style="padding: 10px 10px; margin: 5px;" id="img">+</button><br>
+
+        <button  onclick="calc('4')" style="padding: 10px 10px; margin: 5px;" id="img">4</button>
+        <button  onclick="calc('5')" style="padding: 10px 10px; margin: 5px;" id="img">5</button>
+        <button  onclick="calc('6')" style="padding: 10px 10px; margin: 5px;" id="img">6</button>
+        <button  onclick="calc('-')" style="padding: 10px 10px; margin: 5px;" id="img">-</button><br>
+
+        <button  onclick="calc('7')" style="padding: 10px 10px; margin: 5px;" id="img">7</button>
+        <button  onclick="calc('8')" style="padding: 10px 10px; margin: 5px;" id="img">8</button>
+        <button  onclick="calc('9')" style="padding: 10px 10px; margin: 5px;" id="img">9</button>
+        <button  onclick="calc('*')" style="padding: 10px 10px; margin: 5px;" id="img">*</button><br>
+
+        <button  onclick="calc('/')" style="padding: 10px 10px; margin: 5px;" id="img">/</button>
+        <button  onclick="calc('0')" style="padding: 10px 10px; margin: 5px;" id="img">0</button>
+        <button  onclick="eq()" style="padding: 10px 10px; margin: 5px;" id="img">=</button>
+        <button onclick="clear()" style="padding: 10px 10px; margin: 5px;">C</button>
+
+    </div>
+<script>
+    let arr1 = "";
+
+    function calc(n) {
+        arr1 += n;
+        document.getElementById("display").value = arr1;
+    }
+
+    function eq() {
+        try {
+            document.getElementById("display").value = eval(arr1);
+            arr1 = "";
+        } catch (e) {
+            document.getElementById("display").value = "Error";
+            arr1 = "";
+        }
+    }
+
+    function clear() {
+        document.getElementById("display").value = "";
+        arr1 = "";
+
+    }
+</script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        img {
+            max-width: 50px;
+            margin: 5px ;
+        }
+    </style>
+</head>
+<body>
+    <section>
+        <form id="login">
+        <label  for="fname" accesskey="f"> Name:</label>
+        <input  type="text" id="fname" name="firstName" required tabindex="1"><br><br>
+
+        <label for="pass" accesskey="p">Password:</label>
+        <input type="password" id="pass" name="password" required minlength="6" tabindex="4"><br><br>
+
+        <button onclick="saveData()" id="aa" type="button">Register</button><br><br>
+        <label>
+            <input type="checkbox" id="rememberMe"> Remember Me
+        </label><br><br>
+        </form>
+        <div id="demo"></div>
+
+    </section>
+    <section>
+    <input type="number" id="userIdInput" />
+    <button onclick="getUserById()">Display</button>
+    <div id="userInfo"></div><br><br>
+        <h3>List</h3><br><br>
+    <select id="userDropdown" onchange="onUserChange()">
+        <option value="">Select user</option>
+    </select>
+    <div id="selectedUserInfo"></div>
+    </section>
+
+    <script src="script.js" ></script>
+</body>
+</html>
